@@ -7,7 +7,7 @@ For major upgrades, their structure or content may be changed in the new version
 Check the release notes for the new version– it should indicate whether you need to replace those files with the new ones. If so, compare your old copies with the new ones. Compare paths, salts, rewrite base etc. Apply your custom configs the new files if necessary.
 Upgrade 3.x to 3.x.x
 
-[Backup your Site First!](http://get-simple.info/wiki/how_to:backup_website)
+[Backup your Site First!](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Backup)!!
 
 This is the normal upgrade procedure. Nothing needs to be uninstalled. [Download](https://getsimple-ce.ovh/download/) the new version then extract and ftp the new folders and files to your web server, overwriting the old ones. The simplest procedure is just to upload everything in the zip file to your site root, so that all the old files are overwritten.
 
