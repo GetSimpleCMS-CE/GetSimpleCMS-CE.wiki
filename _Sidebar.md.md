@@ -10,6 +10,7 @@
 ***
 **:checkered_flag: Essential Info**
 * [Basics](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Basics)
+* [Settings](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings)
 ***
 **:art: Themes**
 * ...
