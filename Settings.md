@@ -52,6 +52,6 @@ This section of Settings allows you to change settings particular to the logged 
 * **Username **- Cannot be changed as of GS 3.0. This is the login username.
 * **Email Address** - This is the email address of the logged in user. It is used primarily with the Reset Password feature and by some “contact us” plugins.
 *  **Local Timezone** - This helps show you the correct time that files have been created.
-* **Language **- This changes the language of the backend of the site. You can download additional languages from [Extend](http://get-simple.info/extend/).
+* **Language **- This changes the language of the backend of the site. You can download additional languages from Extend.
 * **Enable the HTML Editor** - Enables the WYSIWYG editor within the page editor.
 * **New Password / Confirm Password** - Only fill in these fields if you want to change your password. Leaving this blank and clicking “Save” leaves your password as-is.
