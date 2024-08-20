@@ -1,4 +1,4 @@
-[About](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki)
+[Start](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki)
 
 ***
 **Installation**
