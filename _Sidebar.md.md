@@ -8,7 +8,7 @@
 * [Migrate](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Migrating)
 * [Backup](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Backup)
 ***
-**:checkered_flag: Essential Info**
+**:construction_worker: Admin Reference**
 * [Basics](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Basics)
 * [Settings](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings)
 ***
