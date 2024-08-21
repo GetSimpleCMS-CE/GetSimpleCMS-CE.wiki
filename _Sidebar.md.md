@@ -11,10 +11,13 @@
 
 **:construction_worker: Admin Reference**
 * [Basics](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Basics)
-
 * [Pages Tab](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Pages-Tab)
 * [Support Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Support)
 * [Settings Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings)
+* Files Tab
+* Theme Tab
+* Backups Tab
+* Plugins Tab
 ***
 
 **:art: Themes**
