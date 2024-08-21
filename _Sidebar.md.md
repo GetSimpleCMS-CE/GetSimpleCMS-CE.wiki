@@ -1,20 +1,25 @@
 **:house: Home**
 * [About](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki)
-
 ***
+
 **:gear: Installation**
 * [Quick Install](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Quick-Install)
 * [Upgrade](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Upgrading)
 * [Migrate](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Migrating)
 * [Backup](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Backup)
 ***
+
 **:construction_worker: Admin Reference**
 * [Basics](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Basics)
-* [Support page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Support)
-* [Settings page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings)
+
+* [Pages Tab](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Pages-Tab)
+* [Support Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Support)
+* [Settings Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings)
 ***
+
 **:art: Themes**
 * ...
 ***
+
 **:electric_plug: Plugins**
 * ...
