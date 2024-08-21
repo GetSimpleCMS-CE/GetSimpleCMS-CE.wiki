@@ -10,7 +10,8 @@
 ***
 **:construction_worker: Admin Reference**
 * [Basics](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Basics)
-* [Settings](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings)
+* [Support page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Support)
+* [Settings page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings)
 ***
 **:art: Themes**
 * ...
