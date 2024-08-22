@@ -15,7 +15,7 @@
 
 * CompanySlider
 
-* Cookies-* 
+* Cookies
 
 * Create_Static_HTML
 
@@ -26,6 +26,8 @@
 * debugCE
 
 * Display_errors_log
+
+* DynPages
 
 * DY_Breadcrumbs
 
@@ -39,9 +41,13 @@
 
 * EasyContactButton
 
+* EasyIcons
+
 * EasySearch
 
 * easySMTPmail
+
+* EasyStats
 
 * Extra_Gallery
 
@@ -52,6 +58,8 @@
 * File_Editor
 
 * formCreator
+
+* harmony
 
 * HelloWorld
 
@@ -91,6 +99,10 @@
 
 * MultiField
 
+* multiMenu
+
+* my-smtp-contact
+
 * News_Manager-beta
 
 * News_Manager_Addons
@@ -111,11 +123,15 @@
 
 * Password_Protect
 
+* photoGrabber
+
 * pluginManager
 
 * Popup-Plugin
 
 * Random_Content
+
+* Read_Time
 
 * Redirect
 
@@ -128,6 +144,8 @@
 * Scrollup
 
 * SelectFilter
+
+* SEOGPT
 
 * ShareOn
 
@@ -144,21 +162,3 @@
 * UploaderExt
 
 * URI_Redirect_Plus
-
-plugin_DynPages
-
-plugin_EasyIcons
-
-plugin_EasyStats
-
-plugin_harmony
-
-plugin_multiMenu
-
-plugin_my-smtp-contact
-
-plugin_photoGrabber
-
-plugin_Read_Time
-
-plugin_SEOGPT
