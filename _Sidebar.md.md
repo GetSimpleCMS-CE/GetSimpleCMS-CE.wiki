@@ -27,7 +27,7 @@
 
 **:electric_plug: Plugins**
 * Plugin Creation
-* CE Compatible Plugins
+* [CE Compatible Plugins](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/CE Compatible Plugins)
 * ...
 ***
 
