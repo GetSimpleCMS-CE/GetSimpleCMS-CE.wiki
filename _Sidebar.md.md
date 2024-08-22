@@ -14,7 +14,7 @@
 * [Pages Tab](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Pages-Tab)
 * [Support Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Support)
 * [Settings Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings)
-* Files Tab
+* [Files Tab](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Files-Tab)
 * Theme Tab
 * Backups Tab
 * Plugins Tab
