@@ -26,3 +26,7 @@
 
 **:electric_plug: Plugins**
 * ...
+***
+
+**:muscle: Advanced Configuration**
+* [gsconfig.php](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/gsconfig.php)
