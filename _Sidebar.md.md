@@ -27,6 +27,7 @@
 
 **:electric_plug: Plugins**
 * Plugin Creation
+* CE Compatible Plugins
 * ...
 ***
 
