@@ -21,11 +21,20 @@
 ***
 
 **:art: Themes**
-* ...
+* Theme Creation
+* Tags Reference
 ***
 
 **:electric_plug: Plugins**
+* Plugin Creation
 * ...
+***
+
+**:memo: Adding and Editing Content**
+* WYSIWYG Editor
+* Components
+* Snippets
+* Custom 404 Page
 ***
 
 **:muscle: Advanced**
