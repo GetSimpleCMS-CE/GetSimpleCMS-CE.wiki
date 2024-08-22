@@ -28,5 +28,6 @@
 * ...
 ***
 
-**:muscle: Advanced Configuration**
+**:muscle: Advanced**
 * [gsconfig.php](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/gsconfig.php)
+* [Debugging](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Debugging)
