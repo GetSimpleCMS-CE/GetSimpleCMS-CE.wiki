@@ -23,7 +23,7 @@
 **:art: Themes**
 * Theme Installation
 * Theme Creation
-* Tags Reference
+* [Template Tags](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Tags)
 ***
 
 **:electric_plug: Plugins**
