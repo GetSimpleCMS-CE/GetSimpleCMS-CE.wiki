@@ -35,7 +35,7 @@
 
 **:memo: Adding and Editing Content**
 * WYSIWYG Editor
-* Components
+* [Components](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Components)
 * Snippets
 * Custom 404 Page
 ***
