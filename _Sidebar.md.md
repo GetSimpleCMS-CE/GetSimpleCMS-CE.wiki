@@ -21,11 +21,13 @@
 ***
 
 **:art: Themes**
+* Theme Installation
 * Theme Creation
 * Tags Reference
 ***
 
 **:electric_plug: Plugins**
+* Plugin Installation
 * Plugin Creation
 * [CE Compatible Plugins](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/CE-Compatible-Plugins)
 * ...
