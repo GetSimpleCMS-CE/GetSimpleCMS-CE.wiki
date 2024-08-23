@@ -13,7 +13,9 @@ At the top right of each component is the PHP coded needed to insert that partic
 
 `<?php get_component('tagline'); ?>`
 
-Hint: To change an existing component's title, double click the title, and it will change to become editable.
+**Hint:** To change an existing component's title, double click the title, and it will change to become editable.
+
+![componenet-title](https://github.com/user-attachments/assets/cd3e4a63-69a8-4d5e-94b4-72b66f05ea90)
 
 ## Components Depending On The Page
 
