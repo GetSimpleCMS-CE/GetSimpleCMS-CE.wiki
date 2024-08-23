@@ -24,6 +24,7 @@
 * Theme Installation
 * Theme Creation
 * [Template Tags](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Tags)
+* [Template Code Snippets](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Code-Snippets)
 ***
 
 **:electric_plug: Plugins**
