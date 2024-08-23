@@ -37,7 +37,7 @@
 * WYSIWYG Editor
 * [Components](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Components)
 * Snippets
-* Custom 404 Page
+* [Custom 404 Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Custom-404-Page)
 ***
 
 **:muscle: Advanced**
