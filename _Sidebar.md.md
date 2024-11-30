@@ -22,19 +22,32 @@
 
 **:art: Themes**
 * Theme Installation
+***
+
+**:art: Theme Development**
 * Theme Creation
+* Step-by-Step Tutorial
+* Template functions
 * [Template Tags](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Tags)
 * [Template Code Snippets](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Code-Snippets)
 ***
 
 **:electric_plug: Plugins**
 * [Plugin Installation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Installation)
-* Plugin Creation
-* ...
+* . . .
 * [CE Compatible Plugins](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/CE-Compatible-Plugins)
 
 ***
 
+**:electric_plug: Plugin Development**
+* Plugin Creation
+* Plugin functions
+* Using the GetSimple Extend API 
+* Plugin Hooks & Filters
+* Using Tabs and Sidebar Menus 
+* Tips & Tricks
+
+***
 **:memo: Adding and Editing Content**
 * WYSIWYG Editor
 * [Components](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Components)
@@ -45,3 +58,10 @@
 **:muscle: Advanced**
 * [gsconfig.php](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/gsconfig.php)
 * [Debugging](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Debugging)
+
+* Change the Admin Password to Salted
+* Page Caching/Indexing
+* Tweak/Configure the .htaccess File
+* CSRF Protection
+* How to setup GetSimple on HTTPS/SSL
+* Lighttpd Permalinks
