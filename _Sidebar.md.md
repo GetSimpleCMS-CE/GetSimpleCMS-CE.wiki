@@ -25,7 +25,7 @@
 ***
 
 **:art: Theme Development**
-* Theme Creation
+* [Theme Creation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Theme-Creation)
 * Step-by-Step Tutorial
 * Template functions
 * [Template Tags](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Tags)
