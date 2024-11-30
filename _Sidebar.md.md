@@ -58,7 +58,6 @@
 **:muscle: Advanced**
 * [gsconfig.php](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/gsconfig.php)
 * [Debugging](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Debugging)
-
 * Change the Admin Password to Salted
 * Page Caching/Indexing
 * Tweak/Configure the .htaccess File
