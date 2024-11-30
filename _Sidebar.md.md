@@ -28,10 +28,11 @@
 ***
 
 **:electric_plug: Plugins**
-* Plugin Installation
+* [Plugin Installation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Installation)
 * Plugin Creation
-* [CE Compatible Plugins](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/CE-Compatible-Plugins)
 * ...
+* [CE Compatible Plugins](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/CE-Compatible-Plugins)
+
 ***
 
 **:memo: Adding and Editing Content**
