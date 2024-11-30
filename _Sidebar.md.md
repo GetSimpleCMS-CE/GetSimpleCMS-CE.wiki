@@ -21,7 +21,7 @@
 ***
 
 **:art: Themes**
-* Theme Installation
+* [Theme Installation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Theme-Installation)
 ***
 
 **:art: Theme Development**
