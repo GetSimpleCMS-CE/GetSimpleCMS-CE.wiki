@@ -65,7 +65,9 @@
 
 * Hosting_Space_Detector
 
-* i18n
+* i18n 
+     * :link: [Download](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n)
+     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n/wiki)
 
 * i18n-CustomFields
 
