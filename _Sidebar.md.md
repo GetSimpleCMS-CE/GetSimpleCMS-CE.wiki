@@ -1,5 +1,6 @@
 **:house: Home**
 * [About](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki)
+
 ***
 
 **:gear: Installation**
@@ -7,6 +8,7 @@
 * [Upgrade](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Upgrading)
 * [Migrate](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Migrating)
 * [Backup](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Backup)
+
 ***
 
 **:construction_worker: Admin Reference**
@@ -18,18 +20,20 @@
 * [Plugins Tab](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugins-Tab)
 * [Support Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Support)
 * [Settings Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings)
-***
 
 ***
+
 **:memo: Adding and Editing Content**
 * [WYSIWYG Editor](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/WYSIWYG-Editor)
 * [Components](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Components)
 * Snippets
 * [Custom 404 Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Custom-404-Page)
+
 ***
 
 **:art: Themes**
 * [Theme Installation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Theme-Installation)
+
 ***
 
 **:art: Theme Development**
@@ -39,6 +43,7 @@
 * [Template Tags](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Tags)
 * [Template Code Snippets](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Code-Snippets)
 * [Partial Template Files](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Partial-Template-Files)
+
 ***
 
 **:electric_plug: Plugins**
@@ -55,6 +60,8 @@
 * Plugin Hooks & Filters
 * Using Tabs and Sidebar Menus 
 * Tips & Tricks
+
+***
 
 **:muscle: Advanced**
 * [gsconfig.php](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/gsconfig.php)
