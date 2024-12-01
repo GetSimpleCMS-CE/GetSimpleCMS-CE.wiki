@@ -20,6 +20,14 @@
 * [Settings Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings)
 ***
 
+***
+**:memo: Adding and Editing Content**
+* [WYSIWYG Editor](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/WYSIWYG-Editor)
+* [Components](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Components)
+* Snippets
+* [Custom 404 Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Custom-404-Page)
+***
+
 **:art: Themes**
 * [Theme Installation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Theme-Installation)
 ***
@@ -47,14 +55,6 @@
 * Plugin Hooks & Filters
 * Using Tabs and Sidebar Menus 
 * Tips & Tricks
-
-***
-**:memo: Adding and Editing Content**
-* [WYSIWYG Editor](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/WYSIWYG-Editor)
-* [Components](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Components)
-* Snippets
-* [Custom 404 Page](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Custom-404-Page)
-***
 
 **:muscle: Advanced**
 * [gsconfig.php](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/gsconfig.php)
