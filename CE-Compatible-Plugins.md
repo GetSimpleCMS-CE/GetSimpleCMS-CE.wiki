@@ -70,6 +70,8 @@
      * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n/wiki)
 
 * i18n-CustomFields
+     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-CustomFields)
+     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-CustomFields/wiki)
 
 * i18n-Gallery
      * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Gallery)
