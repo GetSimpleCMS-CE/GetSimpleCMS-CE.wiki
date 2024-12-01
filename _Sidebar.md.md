@@ -30,6 +30,7 @@
 * [Template functions](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-functions)
 * [Template Tags](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Tags)
 * [Template Code Snippets](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-Code-Snippets)
+* [Partial Template Files](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Partial-Template-Files)
 ***
 
 **:electric_plug: Plugins**
