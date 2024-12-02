@@ -132,6 +132,8 @@
 * Pages_Access
 
 * Pagify
+     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Pagify)
+     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-Pagify/wiki)
 
 * Password_Protect
 
