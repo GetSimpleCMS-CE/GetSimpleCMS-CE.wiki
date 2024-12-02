@@ -28,6 +28,8 @@
 * Display_errors_log
 
 * DynPages
+     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-DynPages)
+     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-DynPages/wiki)
 
 * DY_Breadcrumbs
 
@@ -52,6 +54,8 @@
 * Extra_Gallery
 
 * FAQ
+     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-FAQ)
+     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-FAQ/wiki)
 
 * FBsidebar
 
