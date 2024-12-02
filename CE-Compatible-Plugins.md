@@ -78,8 +78,12 @@
      * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Gallery/wiki)
 
 * i18n-Search
+     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search)
+     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search/wiki)
 
 * i18n-Search-r
+     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search)
+     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search/wiki)
 
 * i18n-Special-Pages
 
