@@ -155,6 +155,15 @@ Echos/Returns the website's theme directory URL. No options.
 
 ***
 
+**get_data_uploads( $echo=true )**
+
+```php
+<?php get_data_uploads(); ?>
+```
+Echos/Returns the website's Data/Uploads directory URL. No options.
+
+***
+
 **get_site_name( $echo=true )**
 
 ```php
