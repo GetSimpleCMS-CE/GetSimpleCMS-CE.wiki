@@ -2,18 +2,18 @@
 
 You can add menu links to any of GetSimple's tabs with the following code
 
-`add_action( 'xxxxxx-sidebar', 'createSideMenu', [array](https://web.archive.org/web/20230204183655/http://www.php.net/array)( 'your-plugin-filename', 'Menu Text' ) );`
+`add_action( 'xxxxxx-sidebar', 'createSideMenu', array( 'your-plugin-filename', 'Menu Text' ) );`
 
 Replace _xxxxxx-sidebar_ with the sidebar you want(e.g.: backups-sidebar, files-sidebar, pages-sidebar, plugins-sidebar, settings-sidebar, support-sidebar or theme-sidebar)
 
 If you want to add multiple links for your plugin, you can add an optional 3rd parameter in the params array:
 
-`add_action( 'xxxxxx-sidebar', 'createSideMenu', [array](https://web.archive.org/web/20230204183655/http://www.php.net/array)( 'your-plugin-filename', 'Menu Text', 'my-action' ) );`
+`add_action( 'xxxxxx-sidebar', 'createSideMenu', array( 'your-plugin-filename', 'Menu Text', 'my-action' ) );`
 
 This way a new parameter my-action is added to the link so you can determine which link was clicked. This can be done by checking in your plugin's main function if $_GET['my-action'] was set:
 
 ```php
-if( [isset](https://web.archive.org/web/20230204183655/http://www.php.net/isset)( $_GET[ 'my-action1' ] ) ){
+if( isset( $_GET[ 'my-action1' ] ) ){
 	...
 }
 ```
@@ -21,8 +21,8 @@ if( [isset](https://web.archive.org/web/20230204183655/http://www.php.net/isset)
 If you want a functionality like the “Edit Page” link which is only visible if the function is active, add a 4th parameter in the params array as false:
 
 ```php
-add_action( 'xxxxxx-sidebar', 'createSideMenu', [array](https://web.archive.org/web/20230204183655/http://www.php.net/array)( 'your-plugin-filename', 'Show It', 'list' ) );
-add_action( 'xxxxxx-sidebar', 'createSideMenu', [array](https://web.archive.org/web/20230204183655/http://www.php.net/array)( 'your-plugin-filename', 'Edit It', 'edit', false ) );
+add_action( 'xxxxxx-sidebar', 'createSideMenu', array( 'your-plugin-filename', 'Show It', 'list' ) );
+add_action( 'xxxxxx-sidebar', 'createSideMenu', array( 'your-plugin-filename', 'Edit It', 'edit', false ) );
 ```
 
 When you click the newly created menu link, the function you registered in register_plugin() will be called, and unless you specified the page your new menu link is on in the 7th argument of register_plugin(), the side menu will disappear.
@@ -32,9 +32,9 @@ If you need to add side bar menu entries to multiple different tabs, you'll want
 ```php
 function page_type()
 {
-	if( [isset](https://web.archive.org/web/20230204183655/http://www.php.net/isset)( $_GET[ 'my-action1' ] ) ){
+	if( isset( $_GET[ 'my-action1' ] ) ){
 		return 'page_type1';
-	} elseif( [isset](https://web.archive.org/web/20230204183655/http://www.php.net/isset)( $_GET[ 'my-action2' ] ) ){
+	} elseif( isset( $_GET[ 'my-action2' ] ) ){
 		return 'page_type2';
 	}
 }
@@ -42,16 +42,16 @@ function page_type()
 
 Let's combine all that knowledge in this example - we want to have a plugin that adds two side bar menu entries: one with edit action in pages tab and one with show action in themes tab. First, let's create the plugin's ID:
 
-`$thisfile = [basename](https://web.archive.org/web/20230204183655/http://www.php.net/basename)( __FILE__, ".php" );`
+`$thisfile = basename( __FILE__, ".php" );`
 
 Then the dynamic page type function that will return proper page type for chosen actions:
 
 ```php
 function page_type()
 {
-	if( [isset](https://web.archive.org/web/20230204183655/http://www.php.net/isset)( $_GET[ 'edit' ] ) ){
+	if( isset( $_GET[ 'edit' ] ) ){
 		return 'pages';
-	} elseif( [isset](https://web.archive.org/web/20230204183655/http://www.php.net/isset)( $_GET[ 'show' ] ) ){
+	} elseif( isset( $_GET[ 'show' ] ) ){
 		return 'themes';
 	}
 }
@@ -74,17 +74,17 @@ register_plugin(
 And the menu entries with proper actions…
 
 ```php
-add_action( 'pages-sidebar', 'createSideMenu', [array](https://web.archive.org/web/20230204183655/http://www.php.net/array)( $thisfile, 'Edit it', 'edit' ) );
-add_action( 'theme-sidebar', 'createSideMenu', [array](https://web.archive.org/web/20230204183655/http://www.php.net/array)( $thisfile, 'Show it', 'show' ) );
+add_action( 'pages-sidebar', 'createSideMenu', array( $thisfile, 'Edit it', 'edit' ) );
+add_action( 'theme-sidebar', 'createSideMenu', array( $thisfile, 'Show it', 'show' ) );
 ```
 
 Finally the plugin's main function with action detection:
 
 ```php
 function main_MyPlugin() {
-	if ( [isset](https://web.archive.org/web/20230204183655/http://www.php.net/isset) ( $_GET['edit'] ) {
+	if ( isset ( $_GET['edit'] ) {
 		...
-	} elseif ( [isset](https://web.archive.org/web/20230204183655/http://www.php.net/isset) ( $_GET['show'] ) {
+	} elseif ( isset ( $_GET['show'] ) {
 		...
 	}
 }
