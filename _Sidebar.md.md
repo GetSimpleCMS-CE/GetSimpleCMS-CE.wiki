@@ -10,6 +10,7 @@
 * [Upgrade](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Upgrading)
 * [Migrate](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Migrating)
 * [Backup](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Backup)
+* [Languages](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Languages)
 
 ***
 
