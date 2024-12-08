@@ -36,7 +36,6 @@
 
 **:art: Themes**
 * [Theme Installation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Theme-Installation)
-
 * [Theme Creation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Theme-Creation)
 * [Step-by-Step Tutorial](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Step%E2%80%90by%E2%80%90Step-Tutorial)
 * [Template functions](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Template-functions)
@@ -49,7 +48,6 @@
 **:electric_plug: Plugins**
 * [Plugin Installation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Installation)
      * [CE Compatible Plugins](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/CE-Compatible-Plugins)
-
 * [Plugin Creation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Creation)
 * [Plugin functions](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-functions)
 * [Plugin Hooks & Filters](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Hooks-&-Filters)
