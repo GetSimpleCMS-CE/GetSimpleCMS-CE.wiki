@@ -9,7 +9,7 @@
 
 ### Failed Login Attempts
 
-There are [hooks](http://get-simple.info/wiki/plugins:hooks_filters) that are available to plugins to add additional logs, but the one that is part of the GetSimple core is **Failed Login** tracking. If there have been any failed logins, you will see the highlighted link on the Support page.
+There are [hooks](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Hooks-&-Filters) that are available to plugins to add additional logs, but the one that is part of the GetSimple core is **Failed Login** tracking. If there have been any failed logins, you will see the highlighted link on the Support page.
 
 ### Website Health Check
 
