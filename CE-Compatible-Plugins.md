@@ -1,184 +1,212 @@
 
-* Accessibility-Sidebar
+## Accessibility-Sidebar
+Accesibilty options for your website.
 
-* AdminRenamer
+## AdminRenamer
+Rename admin panel for better security without gsconfig.
 
-* Auto-open_Page_Options
+## Auto-open_Page_Options
+Automatically opens the page options when editing pages.
 
-* BetterSEO
+## BetterSEO
+Make Get Simple CMS SEO better!
 
-* blockContent
+## blockContent
+New editor wysywig based on editor.js
 
-* Carousel_Creator
+## Carousel_Creator
+Easy to use Carousel Creator.
 
-* CE-Downloader
+## CE-Downloader
+This plugin is to download plugins that supports php8.x
 
-* CompanySlider
+## CompanySlider
+Carousel creator for the logos of yours partners.
 
-* Cookies
+## Cookies
+It is for to accept cookies of web and continue in web.
 
-* Create_Static_HTML
+## Create_Static_HTML
+Generate static HTML files from site navigation.
 
-* currentEvents
+## currentEvents
+Easy to use calendar plugin.
 
-* Custom-Title
+## Custom-Title
+This plugin adds the ability to use a custom title tag.
 
-* debugCE
+## debugCE
+Turn On & Off **DEBUG MODE** without editing gsConfig.
 
-* Display_errors_log
+## Display_errors_log
+Save and display errors 404, and other errors.
 
-* DynPages
-     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-DynPages)
-     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-DynPages/wiki)
+## DynPages
+Replace place holders in pages with dynamic content from components (I18N enabled!).
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-DynPages)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-DynPages/wiki)
 
-* DY_Breadcrumbs
+## DY_Breadcrumbs
+Breadcrumbs navigation for web-site.
 
-* DY_Maintenance
+## DY_Maintenance
+Website maintenance mode.
 
-* DY_WebsiteCustomFields
+## DY_WebsiteCustomFields
+This plugin allows you to specify website custom fields.
 
-* Easy_ContactForm
+## EasyComments
+Easy Comments system for everyone for normal pages and NewsManager!
 
-* EasyComments
+## EasyContactButton
+Add a Contact or WhatsApp button to your theme.
 
-* EasyContactButton
+## EasyIcons
+Use Shortcode on Ckeditor for support FontAwesome or Unicons.
 
-* EasyIcons
+## EasySearch
+Freakin easy searchbar for your website.
 
-* EasySearch
+## easySMTPmail
+Easy to use contact form with Google Captcha and SMTP.
 
-* easySMTPmail
+## easySocialBar
+Easy to use social Link sidebar
 
-* easySocialBar
+## EasyStats
+This plugin shows statistics by counting only unique IP addresses on a website.
 
-* EasyStats
+## Easy_ContactForm
+Easy Contact form for your page.
 
-* Extra_Gallery
+## Extra_Gallery
+Created galleries are available as structured PHP arrays to use in theme.
 
-* FAQ
-     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-FAQ)
-     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-FAQ/wiki)
+## FAQ
+Display FAQs.
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-FAQ)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-FAQ/wiki)
 
-* FBsidebar
+## FBsidebar
 
-* File_Editor
+## File_Editor
 
-* formCreator
+## formCreator
 
-* harmony
+## harmony
 
-* HelloWorld
+## HelloWorld
 
-* Hosting_Space_Detector
+## Hosting_Space_Detector
 
-* i18n 
-     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n)
-     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n/wiki)
+## i18n 
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n/wiki)
 
-* i18n-CustomFields
-     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-CustomFields)
-     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-CustomFields/wiki)
+## i18n-CustomFields
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-CustomFields)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-CustomFields/wiki)
 
-* i18n-Gallery
-     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Gallery)
-     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Gallery/wiki)
+## i18n-Gallery
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Gallery)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Gallery/wiki)
 
-* i18n-Search
-     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search)
-     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search/wiki)
+## i18n-Search
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search/wiki)
 
-* i18n-Search-r
-     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search)
-     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search/wiki)
+## i18n-Search-r
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Search/wiki)
 
-* i18n-Special-Pages
-     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Special-Pages)
-     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Special-Pages/wiki)
+## i18n-Special-Pages
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Special-Pages)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Special-Pages/wiki)
 
-* I18N-Special-Pages-extras-
+## I18N-Special-Pages-extras-
 
-* infopop
+## infopop
 
-* KT_Block_Login
+## KT_Block_Login
 
-* MapCreator
+## MapCreator
 
-* Massive_Admin_Theme
+## Massive_Admin_Theme
 
-* modernScript_CE
+## modernScript_CE
 
-* MonsterGallery
+## MonsterGallery
 
-* Multi-User
+## Multi-User
 
-* MultiBlock
+## MultiBlock
 
-* multiblockMigrator
+## multiblockMigrator
 
-* MultiField
+## MultiField
 
-* multiMenu
+## multiMenu
 
-* my-smtp-contact
+## my-smtp-contact
 
-* News_Manager-beta
+## News_Manager-beta
 
-* News_Manager_Addons
+## News_Manager_Addons
 
-* News_Manager_Auto-open_Options
+## News_Manager_Auto-open_Options
 
-* News_Manager_updated
+## News_Manager_updated
 
-* Newsletter
+## Newsletter
 
-* OnePage-Creator
+## OnePage-Creator
 
-* PageLock
+## PageLock
 
-* Pages_Access
+## Pages_Access
 
-* Pagify
-     * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Pagify)
-     * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-Pagify/wiki)
+## Pagify
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Pagify)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-Pagify/wiki)
 
-* Password_Protect
+## Password_Protect
 
-* photoGrabber
+## photoGrabber
 
-* pluginManager
+## pluginManager
 
-* Popup-Plugin
+## Popup-Plugin
 
-* Random_Content
+## Random_Content
 
-* Read_Time
+## Read_Time
 
-* Redirect
+## Redirect
 
-* Responsive_FileManager_CE
+## Responsive_FileManager_CE
 
-* SA-Toc-Anchors-Plugin
+## SA-Toc-Anchors-Plugin
 
-* SafeEmail
+## SafeEmail
 
-* Scrollup
+## Scrollup
 
-* SelectFilter
+## SelectFilter
 
-* SEOGPT
+## SEOGPT
 
-* ShareOn
+## ShareOn
 
-* Simple_Input_Tabs
+## Simple_Input_Tabs
 
-* Translate
+## Translate
 
-* UpgradeCE
+## UpgradeCE
 
-* Upload_Plugin
+## Upload_Plugin
 
-* Uploadcare
+## Uploadcare
 
-* UploaderExt
+## UploaderExt
 
-* URI_Redirect_Plus
+## URI_Redirect_Plus
