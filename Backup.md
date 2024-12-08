@@ -17,4 +17,4 @@ Sometimes you don't have the ability to do a backup via the control panel as des
      /plugins/
      /theme/ (although, really you only need your active theme)
 
-If you use a [language file](http://get-simple.info/wiki/languages) other than en_US.php, then you may want to also make a copy of the /admin/lang/xx_XX.php language file that you do use.
+If you use a [language file](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Languages) other than en_US.php, then you may want to also make a copy of the /admin/lang/xx_XX.php language file that you do use.
