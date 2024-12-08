@@ -4,6 +4,7 @@
 ***
 
 **:gear: Installation**
+* [Server Requirements](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Server-Requirements)
 * [Quick Install](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Quick-Install)
 * [Upgrade](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Upgrading)
 * [Migrate](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Migrating)
