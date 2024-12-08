@@ -80,7 +80,7 @@ hook_name can be any of these and determines where the function will be called.
 |  welcome-doc-link |  Allows additional documentation links on the Welcome page |
 |  welcome-link |  Allows additional links on the Welcome page |
 
-The following actions allow the customization of the administration menu and are described on **Tabs and Menus**:
+The following actions allow the customization of the administration menu and are described on [Tabs and Menus](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Tabs-and-Menus):
 
 * backups-sidebar, files-sidebar, pages-sidebar, plugins-sidebar, settings-sidebar, support-sidebar, theme-sidebar Allows additional sidebar menu items
 * nav-tab Allow insertion of a new tabbed entry in the navigation bar
