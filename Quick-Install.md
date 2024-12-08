@@ -1,5 +1,5 @@
 ## Quick Install
-To get you started quickly we have made a simple step-by step guide to Building a website with GetSimple. If you need further help there are [full directions for installation and Setup](http://get-simple.info/wiki/installation). If you are installing GetSimple locally the procedure is the same, but you will just be copying files instead of using ftp.
+To get you started quickly we have made a simple step-by step guide to Building a website with GetSimple. If you need further help there are [full directions for installation and Setup](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Installation). If you are installing GetSimple locally the procedure is the same, but you will just be copying files instead of using ftp.
 
 Until you perform the install, any visitors to the site will get a Maintenance Message.
 
