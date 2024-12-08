@@ -60,7 +60,7 @@
 * Plugin Creation
 * Plugin functions
 * Using the GetSimple Extend API 
-* Plugin Hooks & Filters
+* [Plugin Hooks & Filters](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Hooks-&-Filters)
 * Using Tabs and Sidebar Menus 
 * Tips & Tricks
 
