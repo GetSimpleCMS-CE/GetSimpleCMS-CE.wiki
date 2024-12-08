@@ -49,6 +49,8 @@
 
 * easySMTPmail
 
+* easySocialBar
+
 * EasyStats
 
 * Extra_Gallery
