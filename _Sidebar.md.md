@@ -61,7 +61,7 @@
 * [Plugin functions](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-functions)
 * [Plugin Hooks & Filters](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Hooks-&-Filters)
 * [Using Tabs and Sidebar Menus](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Tabs-and-Menus)
-* Tips & Tricks
+* [Tips & Tricks](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Tips-&-Tricks)
 
 ***
 
