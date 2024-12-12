@@ -1,4 +1,4 @@
-There is a [Step-by-Step Tutorial](https://get-simple.info/wiki/themes:tutorial) for converting a static html page into a php template for a GetSimple theme.
+There is a [Step-by-Step Tutorial](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Step%E2%80%90by%E2%80%90Step-Tutorial) for converting a static html page into a php template for a GetSimple theme.
 
 If you are building a site from scratch, converting an existing site to GetSimple or you have a web page you want to use as a template you need to create a GetSimple Theme which will define the html and css of your web pages. Just as a single html file can define a web page there is only one truly required theme file, and that's template.php. template.php defines the html of the default page layout for your site, but you can make other page templates and set particular pages to use an alternative template by choosing it within the Page Options → Template setting:
 
@@ -26,5 +26,5 @@ Other files found in a theme folder are:
 
 * Start any PHP file within your theme with `<?php if(!defined('IN_GS')){ die('you cannot load this page directly.'); } ?>`. This will stop any unwanted direct access to that particular file.
 * Most themes id the body of the html by writing the opening body tag `<body id=“<?php get_page_slug(); ?>” >` It makes it easy to restyle a single page.
-* Many plugins require `<?php get_header(); ?>` between the <head> tags and `<?php get_footer(); ?>` somewhere before the closing </body> tag.
+* Many plugins require `<?php get_header(); ?>` between the `<head>` tags and `<?php get_footer(); ?>` somewhere before the closing `</body>` tag.
 * urls in php template files need to be written as absolute links not relative, in the form `https://www…` or with the path called by `<?php get_site_url(); ?>` or `<?php get_theme_url(); ?>` so that they will always be correct even if the site is moved.
