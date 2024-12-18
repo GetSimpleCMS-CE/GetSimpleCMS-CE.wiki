@@ -18,3 +18,15 @@ Sometimes you don't have the ability to do a backup via the control panel as des
      /theme/ (although, really you only need your active theme)
 
 If you use a [language file](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Languages) other than en_US.php, then you may want to also make a copy of the /admin/lang/xx_XX.php language file that you do use.
+
+## How to Restore a Page Backup
+
+Every time you save your edits on the "Page Edit" screen, a backup of the page is taken and copied over to the Backups tab. Only the latest backup of a page is saved. There are a couple ways to restore from a backup.
+
+1. To restore the page immediately after a save, you can click on the 'Undo' link in the notification bar at the top of the page.
+
+![undo-screenshot](https://github.com/user-attachments/assets/d531bf04-28ad-4a54-acb6-247b1ef0de63)
+
+2. From the "Backup" tab, you can view all the available page backups. To view/delete/restore a particular backup, click into the backup, and all the controls are in the top-right.
+  
+![control-buttons-backup](https://github.com/user-attachments/assets/1f1c2864-8a77-46ba-ae29-fffce7720f54)
