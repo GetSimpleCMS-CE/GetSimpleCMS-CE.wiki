@@ -19,6 +19,8 @@ Sometimes you don't have the ability to do a backup via the control panel as des
 
 If you use a [language file](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Languages) other than en_US.php, then you may want to also make a copy of the /admin/lang/xx_XX.php language file that you do use.
 
+***
+
 ## How to Restore a Page Backup
 
 Every time you save your edits on the "Page Edit" screen, a backup of the page is taken and copied over to the Backups tab. Only the latest backup of a page is saved. There are a couple ways to restore from a backup.
