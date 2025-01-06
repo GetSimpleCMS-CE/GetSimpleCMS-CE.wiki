@@ -1,3 +1,12 @@
+## Accessibility Sidebar
+Accesibilty options for your website.
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Accessibility-Sidebar)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-Accessibility-Sidebar/wiki)
+
+## Auto-open Page Options
+Automatically opens the page options when editing pages.
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Auto-open_Page_Options/)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-Auto-open_Page_Options/wiki)
 
 ## DynPages
 Replace place holders in pages with dynamic content from components (I18N enabled!).
@@ -24,6 +33,11 @@ This plugin adds multilanguage support and hierarchical menus to your website.
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n)
 * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n/wiki)
 
+## i18n DeepL Page Translation
+Translates page content and other fields using the DeepL API.
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n_DeepL_Page_Translation)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n_DeepL_Page_Translation/wiki)
+
 ## i18n-CustomFields
 This plugin allows you to specify custom fields which are displayed when you edit a page.
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-CustomFields)
@@ -33,11 +47,6 @@ This plugin allows you to specify custom fields which are displayed when you edi
 Display image galleries (I18N enabled).
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Gallery)
 * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n-Gallery/wiki)
-
-## i18n DeepL Page Translation
-Translates page content and other fields using the DeepL API.
-* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n_DeepL_Page_Translation)
-* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-i18n_DeepL_Page_Translation/wiki)
 
 ## i18n-Search
 This plugin allows you to search for tags (keywords) and words.
@@ -63,3 +72,8 @@ Simply add contact forms in your pages.
 Split long content into pages.
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Pagify)
 * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-Pagify/wiki)
+
+## PubDate Fix
+Makes pubDate field fixed and editable (with date/time picker), adds lastUpdate field.
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-PubDate_Fix)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-PubDate_Fix/wiki)
