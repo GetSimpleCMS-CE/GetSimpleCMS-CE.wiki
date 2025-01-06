@@ -47,7 +47,7 @@
 
 **:electric_plug: Plugins**
 * [Plugin Installation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Installation)
-     * [CE Compatible Plugins](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/CE-Compatible-Plugins)
+     * [CE Compatible Plugins](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Wikis)
 * [Plugin Creation](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Creation)
 * [Plugin functions](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-functions)
 * [Plugin Hooks & Filters](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugin-Hooks-&-Filters)
