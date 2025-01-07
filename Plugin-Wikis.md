@@ -77,3 +77,8 @@ Split long content into pages.
 Makes pubDate field fixed and editable (with date/time picker), adds lastUpdate field.
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-PubDate_Fix)
 * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-PubDate_Fix/wiki)
+
+## Translate
+Everybody can translate GetSimple!
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Translate)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-Translate/wiki)
