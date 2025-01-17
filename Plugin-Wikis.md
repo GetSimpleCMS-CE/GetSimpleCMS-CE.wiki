@@ -8,6 +8,11 @@ Automatically opens the page options when editing pages.
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Auto-open_Page_Options/)
 * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-Auto-open_Page_Options/wiki)
 
+## Custom Title
+This plugin adds the ability to use a custom title tag.
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Custom-Title)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-Custom-Title/wiki)
+
 ## DynPages
 Replace place holders in pages with dynamic content from components (I18N enabled!).
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-DynPages)
