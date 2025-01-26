@@ -83,6 +83,11 @@ Makes pubDate field fixed and editable (with date/time picker), adds lastUpdate 
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-PubDate_Fix)
 * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-PubDate_Fix/wiki)
 
+## siteData 
+Add custom easy to update fields in your site templates, like Phone Number, Email Address, Business Hours, etc.
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-siteData)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-siteData/wiki)
+
 ## Translate
 Everybody can translate GetSimple!
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Translate)
