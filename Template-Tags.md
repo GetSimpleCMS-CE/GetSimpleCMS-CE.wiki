@@ -197,7 +197,15 @@ Echos the component's contents. Required option is the component slug, which can
 **get_navigation( $currentpage = get_page_slug(false), $classPrefix = "" )**
 
 ```php
-<?php get_navigation( 'tour' ); ?>
+<?php get_navigation(); ?>
+```
+
+or multiple calls on a page with distinct class added:
+
+```php
+<?php get_navigation($currentpage, 'main-nav '); ?>
+
+<?php get_navigation($currentpage, 'mobile-nav '); ?>
 ```
 
 Returns a list of pages that are added to the main menu from each of their edit screens. Required option is what is shown above. This creates a class of 'current' on the <\li> element that is currently the active page. You need to supply the `<ul>` or `<ol>`.
