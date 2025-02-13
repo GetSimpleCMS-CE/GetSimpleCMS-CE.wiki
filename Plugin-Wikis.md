@@ -3,6 +3,11 @@ Accesibilty options for your website.
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Accessibility-Sidebar)
 * :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-Accessibility-Sidebar/wiki)
 
+## AlterLang
+Real Multilingual for Getsimple. Uniques URLs. Better SEO. Helps dealing with several translated version of one page by allowing you to select equivalent pages in different languages.
+* :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-AlterLang)
+* :information_source: [Wiki](https://github.com/GetSimpleCMS-CE-plugins/plugin-AlterLang/wiki)
+
 ## Auto-open Page Options
 Automatically opens the page options when editing pages.
 * :link: [Repo](https://github.com/GetSimpleCMS-CE-plugins/plugin-Auto-open_Page_Options/)
