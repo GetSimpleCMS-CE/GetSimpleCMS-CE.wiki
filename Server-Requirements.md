@@ -29,3 +29,4 @@ For remote servers, upload a file phpinfo.php with the following contents:
 * [Apache mod_rewrite](https://httpd.apache.org/docs/current/mod/mod_rewrite.html) - This is only needed if you want to use [FancyURLs](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Settings) (set within the control panel's 'settings' page). aka rewrite_module.
 * [Curl](https://www.php.net/manual/en/curl.setup.php) - Curl is needed to connect to our API to check for GetSimple updates.
 * [GD Library](https://www.php.net/manual/en/image.installation.php) - This module is needed in order to create thumbnails on uploaded images.
+* [SQLite3](https://www.php.net/manual/en/book.sqlite3.php) - May be required by some newer or more advanced plugins.
