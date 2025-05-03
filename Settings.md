@@ -40,9 +40,18 @@ If you want to add an extension (.html, .htm or .php) to your website's pages, y
 
 `%slug%.html`
 
-Next, you need to make a small change to your root level .htaccess file. Change the Rewrite Rule to this:
+Next, you need to make a small change to your root level .htaccess file. 
+Add the following below the `RewriteBase` line, near the end of the file:
 
-`RewriteRule /?([A-Za-z0-9_-]+).html$ index.php?id= [QSA,L]`
+```
+# Handle .html requests
+RewriteRule ^([A-Za-z0-9_-]+)\.html$ index.php?id=$1 [QSA,L]
+
+# Handle extensionless requests (except for existing files/directories)
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([A-Za-z0-9_-]+)$ $1.html [L,R=301]
+```
 
 NOTE: Change .html to .php (or .htm) in both the Rewrite Rule above and the permalink structure, if you are using that extension instead.
 User Profile
