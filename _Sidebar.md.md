@@ -63,3 +63,4 @@
 * [Page Caching/Indexing](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Caching-Indexing)
 * [Tweak/Configure the .htaccess File](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/.htaccess-File)
 * [Lighttpd Permalinks](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Lighttpd-Permalinks)
+* [Restore Lost Access](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Restore-Lost-Access)
