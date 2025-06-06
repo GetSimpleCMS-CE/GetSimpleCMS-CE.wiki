@@ -16,6 +16,7 @@ This will set the password as "**pass**"
 * After accessing the admin panel, it is extremely important that this password is updated!
 
 ***
+## Salted Password?
 
 If you were previously using a salted password, you will first need to disable this by editing the gsconfig.php file found in the root of your sites install.
 
@@ -29,6 +30,8 @@ and
 
 
 ***
+
+## Missing user file?
 
 If somehow your user file was deleted or missing, you can manually add one by creating a new user file.
 
