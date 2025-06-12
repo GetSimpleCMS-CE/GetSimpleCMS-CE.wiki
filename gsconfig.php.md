@@ -3,12 +3,12 @@
 The engine configuration is located in the **gsconfig.php**, file , the root directory of the site. The settings are done by manually changing the PHP constants of the file (to enable the parameter, you must remove the hash **#** symbol).
 
 ### GSLOGINSALT
-Adds additional hashing of the administrator password with a unique modifier (salt) as an additional system security measure. For recommended values ​​use the link: http://get-simple.info/api/security/.
+Adds additional hashing of the administrator password with a unique modifier (salt) as an additional system security measure. 
 
     # define('GSLOGINSALT', 'your_unique_phrase');
 
 ### GSUSECUSTOMSALT
-Turns off the automatic generation of a unique salt to apply a custom unique string. Used for cookies and secure uploading of files to the server. For recommended values ​​use the link: http://get-simple.info/api/security/.
+Turns off the automatic generation of a unique salt to apply a custom unique string. Used for cookies and secure uploading of files to the server. 
 
     # define('GSUSECUSTOMSALT', 'your_new_salt_value_here');
 
