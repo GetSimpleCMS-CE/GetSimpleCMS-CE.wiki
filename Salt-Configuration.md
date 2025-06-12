@@ -46,6 +46,14 @@ The gsconfig.php file in GetSimple CMS CE uses two different salt mechanisms for
 # define('GSLOGINSALT', 'your_unique_phrase');
 ```
 
+⚠️ Important:
+
+* It is recommended that you stay logged in while applying this change.
+* After this change has been applied, you will need to update all user passwords. 
+
+
+***
+
 
 ## 2. GSUSECUSTOMSALT (General Application Salt)
 
@@ -79,6 +87,11 @@ Final Hash: `sha1("session_abc123securekey456")`
 # Turn off auto-generation of SALT and use a custom value. Used for cookies & upload security.
 # define('GSUSECUSTOMSALT', 'your_new_salt_value_here');
 ```
+
+⚠️ Important:
+
+* Clear your browser cookies or use a private window.
+* Log in again.
 
 ***
 
