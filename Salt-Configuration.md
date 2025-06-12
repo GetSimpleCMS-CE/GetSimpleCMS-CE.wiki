@@ -1,0 +1,112 @@
+# Understanding GetSimple CMS Salt Configuration
+
+The gsconfig.php file in GetSimple CMS CE uses two different salt mechanisms for different security purposes.
+
+
+## 1. GSLOGINSALT (Password Hashing Salt)
+
+### 🔐 Password Hash (GSLOGINSALT)
+
+**Purpose:**
+
+* Used exclusively for user passwords stored in the database
+
+* Secures admin/login panel access
+
+**How It Works:**
+
+`sha1(password + sha1(GSLOGINSALT))`
+
+1. Takes the user's plaintext password
+
+2. If GSLOGINSALT is set:
+
+     * First hashes the salt with SHA1
+
+     * Appends it to the password
+
+3. Hashes the combined string with SHA1
+
+**Example:**
+
+* Password Token: `mysecretword`
+
+* System Salt: `some&long#key`
+
+* Final Hash: `sha1("mysecretword" + sha1("some&long#key"))`
+
+**Where It's Used:**
+
+* In the users table's pwd field
+
+* During login authentication
+
+```php
+# Extra salt to secure your password with. Default is empty for backwards compatibility.
+# define('GSLOGINSALT', 'your_unique_phrase');
+```
+
+
+## 2. GSUSECUSTOMSALT (General Application Salt)
+
+### 🛡️ Custom Salt Hash (GSUSECUSTOMSALT)
+
+**Purpose:**
+
+* Used to enhance system-wide security by applying a custom unique string. 
+
+* Used for cookies/temporary files, session reset, CSRF protection, file uploads, etc.
+
+**How It Works:**
+
+`sha1(value + GSUSECUSTOMSALT)`
+
+1. Takes any input value (session ID, filename, etc.)
+
+2. Appends GSUSECUSTOMSALT directly (no pre-hashing)
+
+3. Hashes the combined string with SHA1
+
+**Example:**
+
+Value: `session_abc123`
+
+GSUSECUSTOMSALT: `securekey456`
+
+Final Hash: `sha1("session_abc123securekey456")`
+
+```php
+# Turn off auto-generation of SALT and use a custom value. Used for cookies & upload security.
+# define('GSUSECUSTOMSALT', 'your_new_salt_value_here');
+```
+
+***
+
+## 🔔 Updating gsconfig.php
+
+After generating hashes, you may need to update gsconfig.php:
+
+Open gsconfig.php (located in your GetSimple root folder).
+
+Update these lines:
+```php
+    define('GSLOGINSALT', 'your_password_salt_here'); // (Optional)
+    define('GSUSECUSTOMSALT', 'your_custom_salt_here'); // (Recommended)
+```
+Save the file.
+
+⚠️ Important:
+
+* Always make backups before applying changes.
+
+* If you change GSLOGINSALT, all users must reset passwords.<br>
+(It is recommended that you stay logged in while applying this change, and after the new Salt has been added, update passwords.)
+
+* If you change GSUSECUSTOMSALT, users may need to log in again (sessions reset).
+
+
+***
+
+## 🔗 Web-Based GetSimple CMS CE Security Salt/Hash Generator
+
+Visit the **[CE Salt Shaker](https://getsimple-ce.ovh/ce-salt-shaker/)** to generate your own custom Salt/Hashs.
