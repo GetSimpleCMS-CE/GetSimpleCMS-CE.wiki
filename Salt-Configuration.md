@@ -119,9 +119,3 @@ Save the file.
 
 * If you change GSUSECUSTOMSALT, users may need to log in again (sessions reset).
 
-
-***
-
-## 🔗 Web-Based GetSimple CMS CE Security Salt/Hash Generator
-
-Visit the **[CE Salt Shaker](https://getsimple-ce.ovh/ce-salt-shaker/)** to generate your own custom Salt/Hashs.
