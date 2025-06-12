@@ -48,7 +48,7 @@ The gsconfig.php file in GetSimple CMS CE uses two different salt mechanisms for
 
 ⚠️ Important:
 
-* It is recommended that you stay logged in while applying this change.
+* It is recommended that you stay logged in while applying this change to avoid the situation where you can't login later.
 * After this change has been applied, you will need to update all user passwords. 
 
 
