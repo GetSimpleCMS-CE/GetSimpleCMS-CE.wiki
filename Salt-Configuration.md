@@ -1,5 +1,7 @@
 # Understanding GetSimple CMS Salt Configuration
 
+GetSimple has the ability to use Salted passwords. A Salt is an extra input into the cryptographic function that encrypts your password. This makes it much harder for cracking attempts to succeed. The encryption is using more characters than just the password, making it harder (i.e. more time-consuming) to brute-force, and dictionary attacks won't work since the encrypted hash does not represent a word(s).
+
 The gsconfig.php file in GetSimple CMS CE uses two different salt mechanisms for different security purposes.
 
 
