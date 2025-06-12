@@ -59,7 +59,7 @@
 **:muscle: Advanced**
 * [gsconfig.php](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/gsconfig.php)
 * [Debugging](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Debugging)
-* [Change the Admin Password to Salted](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Salted-Password)
+* [Salt Configuration](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Salt-Configuration)
 * [Page Caching/Indexing](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Caching-Indexing)
 * [Tweak/Configure the .htaccess File](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/.htaccess-File)
 * [Lighttpd Permalinks](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Lighttpd-Permalinks)
