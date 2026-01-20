@@ -264,18 +264,23 @@ These functions extend the theme API of GetSimple CMS CE with better navigation,
 
 ## Navigation & Hierarchy
 
-### `get_breadcrumbs($separator = ' &raquo; ', $home_text = 'Home', $echo = true)`
+### `get_breadcrumbs($title_type = 'title', $separator = ' &raquo; ', $home_text = 'Home', $echo = true)`
 
 Generates breadcrumb navigation based on the current page hierarchy.
 
 **Behavior:**
 - Starts with a link to the homepage using `$home_text`.
+- `$title_type` displays either Page Title (`title`) or Menu Text (`menu`) for link display.
 - Walks up through parent pages and builds a trail.
 - Appends the current page as a non-linked element at the end.
 
 **Example:**
 ```php
-<?php get_breadcrumbs(' > ', 'Home'); ?>
+<?php get_breadcrumbs('title', ' > ', 'Home'); ?>
+```
+or
+```php
+<?php get_breadcrumbs('menu', ' > ', 'Home'); ?>
 ```
 
 **Output:**
