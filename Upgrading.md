@@ -14,3 +14,48 @@ This is the normal upgrade procedure. Nothing needs to be uninstalled. [Download
 If you don't want to overwrite everything because for instance you have customised or edited your old files or themes then the minimum you need to upload is the folder /admin/ and the file index.php .
 
 After uploading open yoursite.com/admin to complete the upgrade.
+
+## Upgrade
+
+> ⚠️ GetSimple v3.3.16 or newer required.
+> 
+> Always create a backup to protect against the unexpected!
+
+- Download [Update](https://github.com/GetSimpleCMS-CE/update-GetSimpleCMS-CE) package.
+- Overwrite existing files.
+- If you have renamed the default `/admin/` folder, this needs to be reverted back before applying this update. 
+After you have applied the update, you may again personalize this.
+- Update your existing `gsconfig.php` with the following:
+
+Add New:
+```
+# Login Page Default Language;
+$LANG = 'en_EN'; // es_ES, pl_PL, de_DE, uk_UK, etc.
+
+# Sort admin page list by title or menu
+define('GSSORTPAGELISTBY','menu');
+
+# Set CodeMirror Theme (blackboard or default)
+define('GSCMTHEME','blackboard');
+```
+
+Replace section:
+```
+# WYSIWYG toolbars (advanced, basic or [custom config]) 
+# define('GSEDITORTOOL', 'advanced');
+
+# WYSIWYG Editor Options
+# define('GSEDITOROPTIONS', '');
+```
+With updated:
+```
+# WYSIWYG toolbars (advanced, basic, advanced, island, CEbar or [custom config])
+define('GSEDITORTOOL', "CEbar");
+
+# WYSIWYG Editor Options
+define('GSEDITOROPTIONS', '
+extraPlugins:"fontawesome5,youtube,codemirror,cmsgrid,colorbutton,oembed,simplebutton,spacingsliders",
+disableNativeSpellChecker : false,
+forcePasteAsPlainText : true
+');
+```
