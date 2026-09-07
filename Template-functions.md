@@ -108,13 +108,68 @@ function get_my_navigation($currentpage = "", $classPrefix = "", $disableParentL
 	}
 }
 ```
-In your theme template, replace the menu placeholder function call: 
+In your theme template, replace the default menu placeholder function call: 
 
 `<?php get_navigation(); ?>`
 
 With your custom call:
 
 `<?php get_my_navigation(); ?>`
+
+or
+
+`<?php get_my_navigation('', 'nav-', false); ?>`
+
+***
+
+**Call 1:** `<?php get_my_navigation(); ?>`
+
+  * No parameters passed - uses all defaults
+  * $currentpage = "" → defaults to $id (global variable)
+  * $classPrefix = "" → no CSS class prefix
+  * $disableParentLinks = false → parent links ARE clickable
+
+
+**Call 2:** `<?php get_my_navigation('', 'nav-', false); ?>`
+
+  * All parameters explicitly set
+  * $currentpage = "" → defaults to $id (global variable)
+  * $classPrefix = "nav-" → adds "nav-" prefix to all CSS classes
+  * $disableParentLinks = false → parent links ARE clickable
+
+**The Differences in Output:**
+
+Use `get_my_navigation()` when:
+
+  * You don't need custom CSS classes
+  * You want simpler, shorter class names
+  * You're not worried about CSS conflicts
+
+Use `get_my_navigation('', 'nav-', false)` when:
+
+  * You want to avoid CSS conflicts
+  * You want more specific CSS selectors
+  * You're working on a large project with many styles
+  * You want to easily identify navigation elements in your CSS
+
+Common Usage Patterns:
+```php
+// Default - simple menu
+<?php get_my_navigation(); ?>
+
+// With custom prefix for styling
+<?php get_my_navigation('', 'main-nav-', false); ?>
+
+// Disable parent links with prefix
+<?php get_my_navigation('', 'main-nav-', true); ?>
+
+// Current page with prefix
+<?php get_my_navigation('about', 'main-nav-', false); ?>
+```
+
+
+***
+
 
 ## Get Template
 
