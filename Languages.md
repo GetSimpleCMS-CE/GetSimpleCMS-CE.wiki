@@ -19,7 +19,7 @@ GetSimple also provides a way to convert international characters in the page's 
 
 ## Plugin Language Files
 
-There are functions and standards to internationalize (i18n) plugins. [Check them out here.](https://web.archive.org/web/20240205192257/http://get-simple.info/wiki/plugins:i18n)
+There are functions and standards to internationalize (i18n) plugins. [Check them out here.](https://github.com/GetSimpleCMS-CE/GetSimpleCMS-CE/wiki/Plugins-&-Languages-(I18N))
 
 ## CKEditor Language Files
 
